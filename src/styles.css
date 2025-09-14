@@ -1,10 +1,13 @@
 :root {
-  --bg: #f8fafc;
-  --card: #ffffff;
-  --text: #0f172a;
-  --muted: #64748b;
+  --bg: #9dd1d8;
+  --card: #cdddeb;
+  --text: #03060c;
+  --muted: #000000;
   --brand: #2563eb;
-  --border: #e2e8f0;
+  --border: #434c57;
+}
+title{
+ background-color: #03060c;
 }
 * { box-sizing: border-box; }
 html, body, #root { height: 100%; }
